@@ -1,0 +1,37 @@
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #111;
+  color: #eee;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #1a1a1a;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.5);
+}
+
+.games-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+
+.game-card {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 120px;
+  background: #222;
+  border-radius: 10px;
+  text-decoration: none;
+  color: #eee;
+  transition: 0.2s;
+}
+
+.game-card:hover {
+  background: #444;
+  transform: scale(1.05);
+}
